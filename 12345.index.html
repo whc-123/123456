@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园风景 - 照片墙</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            padding: 20px;
+            position: relative;
+        }
+
+        /* 左右固定竖排文字（字母也完美竖排） */
+        .side-text {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 28px;
+            color: #e74c3c;
+            font-weight: bold;
+            /* 关键：用 text-orientation 让字母也竖排 */
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            letter-spacing: 8px;
+        }
+
+        .left-text {
+            left: 30px;
+        }
+
+        .right-text {
+            right: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin: 30px 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .gallery img {
+            width: 100%;
+            max-width: 600px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .gallery img:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 左侧竖排文字 -->
+    <div class="side-text left-text">ybj是大撒比</div>
+
+    <!-- 右侧竖排文字 -->
+    <div class="side-text right-text">ybj是大撒比</div>
+
+    <h1>📷 校园风景照片墙</h1>
+    
+    <div class="gallery">
+        <img src="5.jpg" alt="校园风景1">
+        <img src="5.jpg" alt="校园风景2">
+        <img src="5.jpg" alt="校园风景3">
+        <img src="5.jpg" alt="校园风景4">
+        <img src="5.jpg" alt="校园风景5">
+        <img src="5.jpg" alt="校园风景6">
+        <img src="5.jpg" alt="校园风景7">
+        <img src="5.jpg" alt="校园风景8">
+        <img src="5.jpg" alt="校园风景9">
+        <img src="5.jpg" alt="校园风景10">
+        <img src="5.jpg" alt="校园风景11">
+        <img src="5.jpg" alt="校园风景12">
+        <img src="5.jpg" alt="校园风景13">
+    </div>
+
+    <div class="footer">
+        美丽校园 —— 记录每一个瞬间
+    </div>
+</body>
+</html>
